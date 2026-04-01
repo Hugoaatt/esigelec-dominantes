@@ -137,4 +137,4 @@ chmod +x run.sh
 
 ---
 
-*Projet réalisé dans le cadre du PDL — ESIGELEC Rouen 2024-2025*
+*Projet réalisé dans le cadre du PDL — ESIGELEC Rouen 2025-2026*
